@@ -12,6 +12,8 @@
 
 **One More Ember** ist ein Rogue-like für Mac, Windows, Linux und Steam Deck, das auch ohne dich weiterläuft. Dein Held stürmt durch zufällige Dungeons und schlägt sich allein durch Zombies, Orks und Vampire. Du wählst den Weg, die Beute und die Segen. Stirbt er, bleibt dir das Gold, und der nächste Versuch beginnt stärker.
 
+> **English:** One More Ember is a rogue-like that keeps going without you. Your hero fights on their own; you pick the path, the loot and the blessings. The game is fully playable in English. [Download the latest version](../../releases) for Mac, Windows, Linux or Steam Deck.
+
 <p align="center">
   <img src="docs/readme/kampf.gif" alt="Der Held kämpft gegen die Bosse von Gruft, Friedhof, Finsterwald und Arena" width="720">
 </p>
@@ -29,6 +31,10 @@
 | Steam Deck | `linux-steamdeck.tar.gz` | Im Desktop-Modus entpacken und `OneMoreEmber` in Steam als „Steam-fremdes Spiel“ hinzufügen. |
 
 Die Warnungen auf Mac und Windows erscheinen, weil das Programm noch nicht bei Apple und Microsoft angemeldet ist.
+
+<p align="center">
+  <img src="docs/readme/hauptmenue.jpg" alt="Hauptmenü: Der Held sitzt am Lagerfeuer, daneben Dungeon, Kolosseum, Ewige Upgrades und Optionen" width="720">
+</p>
 
 ## Vier Gebiete, vier Bosse
 
@@ -55,6 +61,19 @@ Alle zehn Ebenen ändert sich die Welt. Jedes Gebiet hat eine eigene Gefahr, und
 
 Hast du alle vier geschafft, geht es von vorn los, nur härter.
 
+## Kolosseum und Ereignisse
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/readme/kolosseum.jpg" alt="Der Held im Kolosseum, umringt von einer Horde"></td>
+    <td width="50%"><img src="docs/readme/haendler.jpg" alt="Der Händler bietet eine Rüstung, einen Ring und einen Heiltrank an"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Kolosseum</b><br>Fünf Wellen, eine Horde und ein Held, der jedes Mal bei null anfängt. Es öffnet sich, sobald du die Gruft hinter dir hast. Dein Lauf im Dungeon wartet solange auf dich.</td>
+    <td valign="top"><b>Ereignisräume</b><br>Beim Händler kaufst du seltene Ware, auf mancher Truhe liegt ein Fluch, und der dunkle Altar will etwas von dir, bevor er etwas gibt.</td>
+  </tr>
+</table>
+
 ## Das entscheidest du
 
 <table>
@@ -63,16 +82,16 @@ Hast du alle vier geschafft, geht es von vorn los, nur härter.
     <td width="50%"><img src="docs/readme/segen.jpg" alt="Drei Segen zur Wahl, mit Hinweisen, wozu sie passen"></td>
   </tr>
   <tr>
-    <td valign="top"><b>Dein Weg</b><br>Kampf, Elite, Schatz, Lager oder Schrein: Nach jedem Raum bestimmst du, wohin es geht. Am Ende jeder Ebene steht ein Wächter.</td>
+    <td valign="top"><b>Dein Weg</b><br>Kampf, Schatz, Lager, Schrein oder ein Ereignis: Nach jedem Raum bestimmst du, wohin es geht. Am Ende jeder Ebene steht ein Wächter.</td>
     <td valign="top"><b>Segen, die sich verstärken</b><br>Kritische Treffer legen Feuer, brennende Gegner explodieren, Brandschaden heilt dich. Die Karten zeigen dir, was zu deinem Helden passt.</td>
   </tr>
   <tr>
     <td><img src="docs/readme/skilltree.jpg" alt="Skilltree mit den Abteilungen Krieger, Schatten, Magier und Glück"></td>
-    <td><img src="docs/readme/prestige.jpg" alt="Prestige-Fenster mit Glut und dauerhaften Boni"></td>
+    <td><img src="docs/readme/prestige.jpg" alt="Ewige Upgrades im Hauptmenü, bezahlt mit Glut"></td>
   </tr>
   <tr>
     <td valign="top"><b>Skilltree</b><br>Krieger, Schatten, Magier oder Glück: vier verzweigte Bäume, die deinen Helden stärken und seine Fähigkeiten ausbauen.</td>
-    <td valign="top"><b>Prestige</b><br>Kommst du nicht mehr weiter, startest du neu und tauschst den Fortschritt gegen Glut. Damit kaufst du Boni, die für immer gelten.</td>
+    <td valign="top"><b>Ewige Upgrades</b><br>Kommst du nicht mehr weiter, startest du neu und tauschst den Fortschritt gegen Glut. Damit kaufst du im Hauptmenü Boni, die für immer gelten.</td>
   </tr>
 </table>
 
@@ -81,6 +100,7 @@ Dazu kommen:
 - **Sechs Fähigkeiten**, vom Feuerball bis zum Schildstoß. Der Held setzt sie selbst ein, und je tiefer du kommst, desto mehr davon sind gleichzeitig aktiv.
 - **Beute in fünf Seltenheiten**, von gewöhnlich bis legendär. Ausgerüstete Waffen und Rüstungen siehst du am Helden.
 - **Upgrades für dein Gold**, das auch hereinkommt, während du weg bist.
+- **Deutsch und Englisch**, umschaltbar in den Optionen.
 - **Autopilot**, der auch Weg und Belohnungen wählt, wenn du nur zuschauen willst.
 
 ## Steuerung
@@ -100,7 +120,6 @@ Alles geht auch mit der Maus. Gespeichert wird automatisch auf deinem Rechner.
 
 - Das Spiel ist eine **Early Beta**. Balance und Inhalte ändern sich noch.
 - Ausprobiert ist es bisher auf Macs ab M1 und unter Linux. Windows, Intel-Macs und ein echtes Steam Deck fehlen noch. Wenn es bei dir hakt, [sag Bescheid](../../issues).
-- Alle Texte gibt es bisher nur auf Deutsch.
 - Neue Versionen lädst du hier herunter. Dein Spielstand bleibt dabei erhalten.
 
 ## Dank
