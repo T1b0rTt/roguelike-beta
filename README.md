@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/titel.jpg" alt="Roguelike: Der Held kämpft von selbst. Du entscheidest, wie weit er kommt." width="100%">
+  <img src="docs/readme/titel.jpg" alt="One More Ember: Der Held kämpft von selbst. Du entscheidest, wie weit er kommt." width="100%">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
   <a href="https://kenney.nl"><img src="docs/readme/badges/kenney.svg" alt="Grafik und Sound: Kenney, CC0"></a>
 </p>
 
-Ein Rogue-like für Mac, Windows, Linux und Steam Deck, das auch ohne dich weiterläuft. Dein Held stürmt durch zufällige Dungeons und schlägt sich allein durch Zombies, Orks und Vampire. Du wählst den Weg, die Beute und die Segen. Stirbt er, bleibt dir das Gold, und der nächste Versuch beginnt stärker.
+**One More Ember** ist ein Rogue-like für Mac, Windows, Linux und Steam Deck, das auch ohne dich weiterläuft. Dein Held stürmt durch zufällige Dungeons und schlägt sich allein durch Zombies, Orks und Vampire. Du wählst den Weg, die Beute und die Segen. Stirbt er, bleibt dir das Gold, und der nächste Versuch beginnt stärker.
 
 <p align="center">
   <img src="docs/readme/kampf.gif" alt="Der Held kämpft gegen die Bosse von Gruft, Friedhof, Finsterwald und Arena" width="720">
@@ -22,11 +22,11 @@ Ein Rogue-like für Mac, Windows, Linux und Steam Deck, das auch ohne dich weite
 
 | System | Datei | Erster Start |
 | --- | --- | --- |
-| Mac ab M1, macOS 13 oder neuer | `mac-apple-silicon.zip` | Entpacken und `Roguelike` öffnen. Blockiert macOS den Start, unter Systemeinstellungen > Datenschutz & Sicherheit „Dennoch öffnen“ wählen. |
+| Mac ab M1, macOS 13 oder neuer | `mac-apple-silicon.zip` | Entpacken und „One More Ember“ öffnen. Blockiert macOS den Start, unter Systemeinstellungen > Datenschutz & Sicherheit „Dennoch öffnen“ wählen. |
 | Mac mit Intel, macOS 13 oder neuer | `mac-intel.zip` | Wie oben. |
-| Windows 10 oder neuer, 64 Bit | `windows.zip` | Alles entpacken und `Roguelike.exe` starten. Meldet sich SmartScreen, auf „Weitere Informationen“ und „Trotzdem ausführen“ klicken. |
-| Linux, 64 Bit | `linux-steamdeck.tar.gz` | Entpacken und `Roguelike` starten. Bricht der Start mit einer Sandbox-Meldung ab, hilft `./Roguelike --no-sandbox`. |
-| Steam Deck | `linux-steamdeck.tar.gz` | Im Desktop-Modus entpacken und `Roguelike` in Steam als „Steam-fremdes Spiel“ hinzufügen. |
+| Windows 10 oder neuer, 64 Bit | `windows.zip` | Alles entpacken und `OneMoreEmber.exe` starten. Meldet sich SmartScreen, auf „Weitere Informationen“ und „Trotzdem ausführen“ klicken. |
+| Linux, 64 Bit | `linux-steamdeck.tar.gz` | Entpacken und `OneMoreEmber` starten. Bricht der Start mit einer Sandbox-Meldung ab, hilft `./OneMoreEmber --no-sandbox`. |
+| Steam Deck | `linux-steamdeck.tar.gz` | Im Desktop-Modus entpacken und `OneMoreEmber` in Steam als „Steam-fremdes Spiel“ hinzufügen. |
 
 Die Warnungen auf Mac und Windows erscheinen, weil das Programm noch nicht bei Apple und Microsoft angemeldet ist.
 
